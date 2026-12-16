@@ -1,0 +1,71 @@
+.awards-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.awards-title {
+    font-size: 2rem;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.awards-description {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.awards-section ul {
+    padding-left: 20px;
+}
+
+.awards-section li {
+    margin-bottom: 12px;
+}
+
+.press-logos {
+    width: 90%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto 0;
+}
+
+/* Tablets and mobile devices */
+@media (max-width: 767px) {
+    .awards-title {
+        font-size: 1.7rem;
+    }
+
+    .awards-description {
+        font-size: 0.95rem;
+    }
+
+    .awards-section ul {
+        padding-left: 18px;
+    }
+
+    .awards-section li {
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    .press-logos {
+        width: 100%;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+    .awards-title {
+        font-size: 1.5rem;
+    }
+
+    .awards-section {
+        margin-top: 20px !important;
+    }
+
+    .awards-section .row {
+        --bs-gutter-x: 0.75rem;
+    }
+}

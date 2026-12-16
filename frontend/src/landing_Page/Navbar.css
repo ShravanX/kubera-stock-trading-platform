@@ -1,0 +1,147 @@
+.navbar-custom {
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.025);
+  z-index: 1030;
+}
+
+.navbar-container {
+  min-height: 60px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  margin-right: 40px;
+}
+
+.navbar-logo img {
+  display: block;
+  width: 140px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.navbar-custom .navbar-nav {
+  gap: 28px;
+}
+
+.navbar-custom .navbar-link {
+  position: relative;
+  padding: 19px 0;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.navbar-custom .navbar-link:hover,
+.navbar-custom .navbar-link.active {
+  color: #387ed1;
+}
+
+.navbar-custom .navbar-link::after {
+  position: absolute;
+  content: "";
+  bottom: 11px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  border-radius: 5px;
+  background: #387ed1;
+  transition: width 0.25s ease;
+}
+
+.navbar-custom .navbar-link:hover::after,
+.navbar-custom .navbar-link.active::after {
+  width: 100%;
+}
+
+
+.navbar-menu-item {
+  display: flex;
+  align-items: center;
+  margin-left: 5px;
+}
+
+.navbar-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.navbar-menu-btn:hover {
+  background: #f5f8fc;
+}
+
+.navbar-menu-btn span {
+  display: block;
+  width: 19px;
+  height: 2px;
+  border-radius: 2px;
+  background: #424242;
+}
+
+.custom-toggler {
+  padding: 7px 9px;
+  border: 1px solid #e3e7ed;
+  border-radius: 8px;
+  box-shadow: none !important;
+}
+
+.custom-toggler:focus {
+  outline: 2px solid rgba(56, 126, 209, 0.2);
+}
+
+@media (max-width: 991.98px) {
+  .navbar-container {
+    min-height: 55px;
+  }
+
+  .navbar-custom .navbar-nav {
+    align-items: stretch !important;
+    gap: 0;
+    padding: 12px 0 16px;
+  }
+
+  .navbar-custom .navbar-link {
+    padding: 10px 8px;
+    border-radius: 6px;
+  }
+
+  .navbar-custom .navbar-link:hover,
+  .navbar-custom .navbar-link.active {
+    background: #f2f7ff;
+  }
+
+  .navbar-custom .navbar-link::after {
+    display: none;
+  }
+
+  .navbar-menu-item {
+    margin: 10px 0 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-container {
+    min-height: 52px;
+  }
+
+  .navbar-logo {
+    margin-right: 12px;
+  }
+
+  .navbar-logo img {
+    width: 120px;
+  }
+}

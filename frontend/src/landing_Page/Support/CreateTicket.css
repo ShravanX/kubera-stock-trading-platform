@@ -1,0 +1,112 @@
+
+.ticket-page {
+  padding-top: 35px;
+  padding-bottom: 50px;
+  color: #424242;
+}
+
+.ticket-heading {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 65px;
+}
+
+.ticket-grid {
+  row-gap: 45px;
+}
+
+.ticket-column {
+  min-width: 0;
+}
+
+.ticket-section {
+  height: 100%;
+}
+
+.ticket-section-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 50px;
+}
+
+.ticket-section-title i {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.ticket-topic-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ticket-topic-list li {
+  margin-bottom: 21px;
+  line-height: 1.5;
+}
+
+.ticket-topic-list a {
+  color: #387ed1;
+  text-decoration: none;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.ticket-topic-list a:hover {
+  color: #222;
+}
+
+/* Tablets */
+@media (max-width: 991.98px) {
+  .ticket-page {
+    padding-top: 28px;
+  }
+
+  .ticket-heading {
+    font-size: 27px;
+    margin-bottom: 45px;
+  }
+
+  .ticket-section-title {
+    font-size: 21px;
+    margin-bottom: 30px;
+  }
+
+  .ticket-topic-list li {
+    margin-bottom: 18px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 575.98px) {
+  .ticket-page {
+    padding: 25px 20px 35px;
+  }
+
+  .ticket-heading {
+    font-size: 23px;
+    margin-bottom: 35px;
+  }
+
+  .ticket-grid {
+    row-gap: 35px;
+  }
+
+  .ticket-section-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
+
+  .ticket-topic-list a {
+    font-size: 16px;
+  }
+
+  .ticket-topic-list li {
+    margin-bottom: 16px;
+  }
+}
